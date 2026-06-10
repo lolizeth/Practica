@@ -1,0 +1,2 @@
+¿Que es git?
+R/git es un sistema de control de versiones
